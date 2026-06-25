@@ -1,0 +1,44 @@
+{
+  "avp_version": "1.0",
+  "project_id": "whatsapp",
+  "version_tag": "v0",
+  "message": "",
+  "author": "unknown",
+  "timestamp": "2026-06-25T17:57:33Z",
+  "sha256": "19128679adcfd4b0a352320fdd6254f5fc9905f6aef8f681d2c89bfbf71c7fdd",
+  "file_size": 7666800,
+  "duration_ms": 479168,
+  "audio": {
+    "sample_rate": 48000,
+    "bit_depth": 4,
+    "channels": 2,
+    "format": "WAV"
+  },
+  "analysis": {
+    "bpm": 119.68085106382979,
+    "bpm_confidence": 0.9,
+    "key": "C major",
+    "key_confidence": 0.85,
+    "lufs_integrated": -7.929435957329303,
+    "lufs_short_term": 0.0,
+    "lufs_momentary": 0.0,
+    "lufs_range": 0.0,
+    "true_peak_dbtp": 0.9843493700027466,
+    "rms_db": -9.984657287597656,
+    "dynamic_range": 9.984657287597656,
+    "stereo_correlation": 0.8292025244238028,
+    "crest_factor_db": 9.984657287597656,
+    "spectral_centroid_mean": 3069.9155267583455,
+    "zero_crossing_rate": 0.04246172804116832
+  },
+  "chain": [],
+  "assets": {
+    "waveform_png": ".wormy\\assets\\19128679_waveform.png",
+    "spectrogram_png": ".wormy\\assets\\19128679_spectrogram.png"
+  },
+  "parent_version": "",
+  "branch": "main",
+  "template_exports": [],
+  "processing_backend": "pedalboard",
+  "plugin_fallbacks": []
+}
